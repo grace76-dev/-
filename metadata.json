@@ -1,0 +1,6 @@
+{
+  "name": "유튜브 영상 다운로더 (Max 6 hours)",
+  "description": "최대 6시간의 긴 유튜브 영상을 빠르고 안정적으로 다운로드할 수 있는 도구입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
